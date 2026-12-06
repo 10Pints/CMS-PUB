@@ -1,4 +1,12 @@
-QUESTION: I want to try to assess the market demand for a new commissioning management system in the oil and gas refinery build business sector. 
+Eceutuve Summary: 
+I want to try to assess the market demand for a new commissioning management system in the oil and gas refinery build business sector. 
+
+The market in the oil and gas sector is populated by competitors, but that is not a bad sign as it shows there is demand.
+The big players line Exxon tend not to buy CMS software, but expect it in the service provider's bundle.
+Real oportunity exists. The Philippine market is very interest as the pain of exposed corruption in some major publics builds creates real demand.
+When I was involved with Exxon and Chevron it was interesting to note that same commissioning errors were being made across different projects .. and firefighting by commissioning teams brought in late is a real issue for the company.
+
+Detail:
 This sector contains companies like Exxon Mobil, Chevron, BP, Shell. Boroughs and so on. 
 I wrote such a system back in 2003 for a commissioning and recruitment agency for skilled engineers to this trade called Dexcrest of Stevage, UK. 
 Nigel Pickard the MD is. Good friend. 
@@ -79,4 +87,3 @@ Prompt:
 Ok so I think first let's look at other markets because this software can be used to commission ANY  build from the simplest like a private house to the most complex like a refinery, hospital, data center and so on. 
 Maybe the Philippines and emerging countries are a good market as the people high up in politics  are aware of the need for quality on these government  funded projects.
 
-Response:
