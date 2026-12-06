@@ -4,7 +4,9 @@ Mati City, Philippines | terry.watts.1@gmail.com | github.com/10Pints
 
 ## Profile
 
-Software engineer with 30+ years across defence, space, finance, energy and telecoms. Creator, owner and lead developer of a commissioning management system used on large plant construction projects, including oil refineries. Former university lecturer (Davao Oriental State University and University of Mindanao). Now applying AI-assisted development and quality-first engineering to build useful software in the Philippines and to train local graduates.
+Software engineer with 30+ years across defence, space, finance, energy and telecoms. Creator, owner and lead developer of a commissioning management system used on large plant construction projects, including oil refineries. 
+Product Owner of a Bitcoin trading platform software Development at Arringo, Malta.
+Former university lecturer (Davao Oriental State University and University of Mindanao). Now applying AI-assisted development and quality-first engineering to build useful software in the Philippines and to train local graduates.
 
 ## Early achievement
 
